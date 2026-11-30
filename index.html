@@ -87,11 +87,14 @@
           <a class="lab-project" href="/lab/kafka-playground/" aria-labelledby="kafka-title" aria-describedby="kafka-description">
             <div>
               <span class="lab-version">Lab · v0.1.0</span>
-              <h4 id="kafka-title">Kafka Playground</h4>
+              <h4 id="kafka-title">Kafka Playground <span class="lab-arrow" aria-hidden="true">↗</span></h4>
               <span class="lab-tagline">Build it. Break it. Understand it.</span>
+              <p id="kafka-description">An interactive visual lab for understanding Apache Kafka. Build your own system, simulate traffic spikes, and explore message flow, consumer lag, and recovery.</p>
             </div>
-            <p id="kafka-description">An interactive visual lab for understanding Apache Kafka. Build your own system, simulate traffic spikes, and explore message flow, consumer lag, and recovery.</p>
-            <span class="lab-arrow" aria-hidden="true">↗</span>
+            <picture>
+              <source media="(max-width:520px)" srcset="/assets/kafka-topology-mobile.webp" width="724" height="710">
+              <img class="lab-preview" src="/assets/kafka-topology.webp" width="1574" height="580" loading="lazy" decoding="async" alt="Messages flow from the Producer through three Kafka partitions and their assigned consumers to the Downstream service.">
+            </picture>
           </a>
         </div>
       </div>
