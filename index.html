@@ -27,7 +27,7 @@
     <a href="/" data-home-link="" class="wordmark" aria-label="Lily">Lily<span class="dot">.</span></a>
     <nav class="nav" aria-label="Main navigation" data-main-nav>
       <a href="/#articles" data-home-link="#articles" data-ui-en="Articles" data-ui-zh="文章">Articles</a>
-      <a href="/#topics" data-home-link="#topics" data-ui-en="Explore" data-ui-zh="探索">Explore</a>
+      <a href="/#topics" data-home-link="#topics" data-ui-en="Lab" data-ui-zh="小实验">Lab</a>
       <a href="/#about" data-home-link="#about" data-ui-en="About Lily ↗" data-ui-zh="关于 Lily ↗" class="nav-feature">About Lily ↗</a>
     </nav>
     <nav class="language-switch" aria-label="Website language / 网站语言" data-language-switch>
@@ -86,28 +86,21 @@
       </div>
     </div>
   </section>
-  <section class="three-section" id="topics">
+  <section class="lab-section" id="topics">
     <div class="container">
-      <div class="section-heading"><div><div class="section-kicker">What you'll find here</div><h2>A bit of everything tech.</h2></div></div>
-      <div class="topic-grid">
-        <div class="topic"><span class="topic-number">01 /</span><h3>Guides</h3><p>Useful tutorials, buying comparisons and ways to solve problems. If something can be explained simply, why make it complicated?</p></div>
-        <div class="topic"><span class="topic-number">02 /</span><h3>Explorations</h3><p>Products and technologies that spark my curiosity. I look into them, think them through and share my own observations.</p></div>
-        <div class="lab-listing">
-          <div class="topic"><span class="topic-number">03 /</span><h3>Lab</h3><p>Little tools, AI experiments and spontaneous ideas. Making something work is fun; failures are worth learning from, too.</p></div>
-          <a class="lab-project" href="/lab/kafka-playground/" aria-labelledby="kafka-title" aria-describedby="kafka-description">
-            <div>
-              <span class="lab-version">Lab · v0.1.0</span>
-              <h4 id="kafka-title">Kafka Playground <span class="lab-arrow" aria-hidden="true">↗</span></h4>
-              <span class="lab-tagline">Build it. Break it. Understand it.</span>
-              <p id="kafka-description">An interactive visual lab for understanding Apache Kafka. Build your own system, simulate traffic spikes, and explore message flow, consumer lag, and recovery.</p>
-            </div>
-            <picture>
-              <source media="(max-width:520px)" srcset="/assets/kafka-topology-mobile.webp" width="724" height="710">
-              <img class="lab-preview" src="/assets/kafka-topology.webp" width="1574" height="580" loading="lazy" decoding="async" alt="Messages flow from the Producer through three Kafka partitions and their assigned consumers to the Downstream service.">
-            </picture>
-          </a>
+      <div class="section-heading"><h2>Lab</h2></div>
+      <a class="lab-project" href="/lab/kafka-playground/" aria-labelledby="kafka-title" aria-describedby="kafka-description">
+        <div>
+          <span class="lab-version">Lab · v0.1.0</span>
+          <h3 id="kafka-title">Kafka Playground <span class="lab-arrow" aria-hidden="true">↗</span></h3>
+          <span class="lab-tagline">Build it. Break it. Understand it.</span>
+          <p id="kafka-description">Trigger a traffic spike and see if your Kafka consumers can catch up.</p>
         </div>
-      </div>
+        <picture>
+          <source media="(max-width:520px)" srcset="/assets/kafka-topology-mobile.webp" width="724" height="710">
+          <img class="lab-preview" src="/assets/kafka-topology.webp" width="1574" height="580" loading="lazy" decoding="async" alt="Messages flow from the Producer through three Kafka partitions and their assigned consumers to the Downstream service.">
+        </picture>
+      </a>
     </div>
   </section>
   <section class="about" id="about">

@@ -27,7 +27,7 @@
     <a href="/zh/" data-home-link="" class="wordmark" aria-label="Lily">Lily<span class="dot">.</span></a>
     <nav class="nav" aria-label="主导航" data-main-nav>
       <a href="/zh/#articles" data-home-link="#articles" data-ui-en="Articles" data-ui-zh="文章">文章</a>
-      <a href="/zh/#topics" data-home-link="#topics" data-ui-en="Explore" data-ui-zh="探索">探索</a>
+      <a href="/zh/#topics" data-home-link="#topics" data-ui-en="Lab" data-ui-zh="小实验">小实验</a>
       <a href="/zh/#about" data-home-link="#about" data-ui-en="About Lily ↗" data-ui-zh="关于 Lily ↗" class="nav-feature">关于 Lily ↗</a>
     </nav>
     <nav class="language-switch" aria-label="Website language / 网站语言" data-language-switch>
@@ -86,28 +86,21 @@
       </div>
     </div>
   </section>
-  <section class="three-section" id="topics">
+  <section class="lab-section" id="topics">
     <div class="container">
-      <div class="section-heading"><div><div class="section-kicker">这里有什么</div><h2>各种有趣的科技探索。</h2></div></div>
-      <div class="topic-grid">
-        <div class="topic"><span class="topic-number">01 /</span><h3>实用指南</h3><p>用得上的教程、选购对比和解决问题的办法。能解释清楚的，就不故作复杂。</p></div>
-        <div class="topic"><span class="topic-number">02 /</span><h3>科技探索</h3><p>最近好奇的产品和技术，查一查、想一想，再写点自己的观察。</p></div>
-        <div class="lab-listing">
-          <div class="topic"><span class="topic-number">03 /</span><h3>小实验</h3><p>动手尝试的小工具、AI 实验和突发奇想。做得出来最好，失败也有收获。</p></div>
-          <a class="lab-project" href="/lab/kafka-playground/" aria-labelledby="kafka-title" aria-describedby="kafka-description">
-            <div>
-              <span class="lab-version">小实验 · v0.1.0</span>
-              <h4 id="kafka-title" lang="en">Kafka Playground <span class="lab-arrow" aria-hidden="true">↗</span></h4>
-              <span class="lab-tagline" lang="en">Build it. Break it. Understand it.</span>
-              <p id="kafka-description">一个可以动手探索 Kafka 的可视化实验室。搭建自己的系统，模拟流量突增，观察消息流动、消费积压和系统恢复。</p>
-            </div>
-            <picture>
-              <source media="(max-width:520px)" srcset="/assets/kafka-topology-mobile.webp" width="724" height="710">
-              <img class="lab-preview" src="/assets/kafka-topology.webp" width="1574" height="580" loading="lazy" decoding="async" alt="消息从生产者流入 Kafka 主题的三个分区，经消费组中对应的消费者到达下游服务。">
-            </picture>
-          </a>
+      <div class="section-heading"><h2>小实验</h2></div>
+      <a class="lab-project" href="/lab/kafka-playground/" aria-labelledby="kafka-title" aria-describedby="kafka-description">
+        <div>
+          <span class="lab-version">小实验 · v0.1.0</span>
+          <h3 id="kafka-title" lang="en">Kafka Playground <span class="lab-arrow" aria-hidden="true">↗</span></h3>
+          <span class="lab-tagline" lang="en">Build it. Break it. Understand it.</span>
+          <p id="kafka-description">制造一次流量突增，看看 Kafka 消费者能不能追上积压的消息。</p>
         </div>
-      </div>
+        <picture>
+          <source media="(max-width:520px)" srcset="/assets/kafka-topology-mobile.webp" width="724" height="710">
+          <img class="lab-preview" src="/assets/kafka-topology.webp" width="1574" height="580" loading="lazy" decoding="async" alt="消息从生产者流入 Kafka 主题的三个分区，经消费组中对应的消费者到达下游服务。">
+        </picture>
+      </a>
     </div>
   </section>
   <section class="about" id="about">
