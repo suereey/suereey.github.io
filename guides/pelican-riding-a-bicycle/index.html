@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN" data-site-page="article" data-content-language="zh">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F5F8FC">
+  <meta name="description" content="每当有新模型发布，X 上就有人翻出那道老题，让 AI 画一只骑自行车的鹈鹕。如今这只鸟有时骑着红色自行车沿海岸兜风，有时干脆当上了游戏主角，在一座 3D 城市里穿街过巷。把几个模型的作品放在一起，不用懂代码，你也看得出哪只鸟骑得最自然，挑得出自己最喜欢的画风。">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="为什么经常看到有人用「鹈鹕骑自行车」测 AI？">
+  <meta property="og:description" content="每当有新模型发布，X 上就有人翻出那道老题，让 AI 画一只骑自行车的鹈鹕。如今这只鸟有时骑着红色自行车沿海岸兜风，有时干脆当上了游戏主角，在一座 3D 城市里穿街过巷。把几个模型的作品放在一起，不用懂代码，你也看得出哪只鸟骑得最自然，挑得出自己最喜欢的画风。">
+  <meta property="og:image" content="https://suereey.com/guides/pelican-riding-a-bicycle/cover.png">
+  <meta property="og:image:alt" content="一只白色鹈鹕骑着青绿色自行车，橙色脚蹼踩在踏板上。">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:url" content="https://suereey.com/guides/pelican-riding-a-bicycle/">
+  <link rel="canonical" href="https://suereey.com/guides/pelican-riding-a-bicycle/">
+  <title>为什么经常看到有人用「鹈鹕骑自行车」测 AI？ — Lily</title>
+  <script src="/assets/site.js"></script>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="stylesheet" href="article.css">
+</head>
+<body>
+<header class="site-header" data-ui-region lang="en">
+  <div class="container header-inner">
+    <a href="/" data-home-link="" class="wordmark" aria-label="Lily">Lily<span class="dot">.</span></a>
+    <nav class="nav" aria-label="Main navigation" data-main-nav>
+      <a href="/#articles" data-home-link="#articles" data-ui-en="Articles" data-ui-zh="文章">Articles</a>
+      <a href="/#topics" data-home-link="#topics" data-ui-en="Explore" data-ui-zh="探索">Explore</a>
+      <a href="/#about" data-home-link="#about" data-ui-en="About Lily ↗" data-ui-zh="关于 Lily ↗" class="nav-feature">About Lily ↗</a>
+    </nav>
+    <nav class="language-switch" aria-label="Website language / 网站语言" data-language-switch>
+      <a href="/" lang="en" hreflang="en" data-ui-choice="en" aria-label="English website" aria-current="true">EN</a>
+      <a href="/zh/" lang="zh-CN" hreflang="zh-Hans" data-ui-choice="zh" aria-label="中文网站">中文</a>
+    </nav>
+  </div>
+</header>
+<main class="article"><div class="container article-layout">
+  <a href="/#articles" class="back" data-ui-region lang="en" data-home-link="#articles" data-ui-en="← Back to articles" data-ui-zh="← 返回文章列表">← Back to articles</a>
+  <header class="article-head">
+    <span class="tag">科技探索 · AI 绘图</span>
+    <h1>为什么经常看到有人用「鹈鹕骑自行车」测 AI？</h1>
+    <div class="meta"><span>作者 Lily</span><time datetime="2026-12-01">2026 年 12 月 1 日</time><span class="translation-status">中文原文</span></div>
+  </header>
+
+  <article class="article-body pelican" aria-label="文章正文"><p>每当有新模型发布，X 上就有人翻出那道老题，让 AI 画一只骑自行车的鹈鹕。如今这只鸟有时骑着红色自行车沿海岸兜风，有时干脆当上了游戏主角，在一座 3D 城市里穿街过巷。把几个模型的作品放在一起，不用懂代码，你也看得出哪只鸟骑得最自然，挑得出自己最喜欢的画风。</p>
+<h2 id="这道题是怎么来的">这道题是怎么来的？</h2>
+<p>这道题要从 Simon Willison 在 2024 年做的一个小实验说起。他喜欢鹈鹕，又猜当时网上大概还找不到一张鹈鹕骑车的 SVG，模型不太可能在训练时见过现成的图。10 月 25 日，他公开了 16 个模型的作品。它们拿到的都是同一句提示词。</p>
+<blockquote>
+<p id="pelican-prompt-1">Generate an SVG of a pelican riding a bicycle</p>
+</blockquote>
+<p>Simon 只要求用 SVG 画一只骑自行车的鹈鹕，交一张静态图就行。在哪儿骑、画成什么风格，都由模型自己决定。Simon 把同一句话交给 6 月版和 10 月版的 Claude 3.5 Sonnet，又把两张图并排贴了出来。现在还能翻回去看那只像是用几个椭圆拼起来的早期鹈鹕。<a href="https://simonwillison.net/2024/Oct/25/pelicans-on-a-bicycle/">Simon 的原文和第一批作品</a> · <a href="https://github.com/simonw/pelican-bicycle">原始 SVG 文件</a></p>
+<p>为什么要点名 SVG（Scalable Vector Graphics，可缩放矢量图形）？因为这种图可以用文字写出来。比如，模型写一个 <code>&lt;circle&gt;</code> 就能画出圆形的车轮，用一段 <code>&lt;path&gt;</code> 就能勾出鹈鹕的长喙。把这段代码放进浏览器，就能看到它画的鸟和车。<a href="https://developer.mozilla.org/zh-CN/docs/Web/SVG">MDN 的 SVG 介绍</a></p>
+<p>2024 年 12 月，Simon 让 Gemini 画完这张图，顺手又问了一句 <code>now animate it</code>，画里的鹈鹕就开始蹬车了。2025 年 6 月，Simon 受邀在旧金山举行的 AI Engineer World’s Fair 上作主题演讲，用不同模型画的鹈鹕串起了大语言模型在过去半年里的变化。2026 年 2 月 19 日，Gemini 3.1 Pro 发布时，Google 的 Jeff Dean 把新旧两代模型生成的骑车动画放进了同一段对比视频。那句熟悉的提示词里只多了一个词，<code>animated</code>。<a href="https://simonwillison.net/2024/Dec/6/gemini-exp-1206/">Simon 的两轮对话和动画</a> · <a href="https://simonwillison.net/2025/Jun/6/six-months-in-llms/">Simon 的演讲图文稿</a> · <a href="https://x.com/JeffDean/status/2024525132266688757">Jeff Dean 的对比视频</a></p>
+<p>还可以把题目改成游戏。Addy Osmani 做了一只在城里骑车的鹈鹕。按他后来在回复里的回忆，起初他想要一个有音乐和音效的 3D 骑行游戏，演示里的镜头是后来又调过的。<a href="https://x.com/addyosmani/status/2102436416437580159">看城市骑行演示</a> · <a href="https://x.com/addyosmani/status/2102470115283583233">看他怎么描述起手的提示词</a></p>
+<h2 id="prompts">怎么让 AI 画一只骑车的鹈鹕？</h2>
+<div class="table-scroll" tabindex="0" role="region" aria-label="文章表格 1，可左右滚动"><table>
+<thead>
+<tr class="header">
+<th>想试什么</th>
+<th>复制这句提示词</th>
+<th>出处</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>复现经典静态图</td>
+<td><code id="pelican-prompt-3">Generate an SVG of a pelican riding a bicycle</code><button type="button" class="copy" data-copy="pelican-prompt-3" hidden="hidden">复制原文</button></td>
+<td><a href="https://simonwillison.net/2024/Oct/25/pelicans-on-a-bicycle/">Simon Willison 的原题</a> · <a href="https://x.com/karpathy/status/1891720635363254772">Karpathy 用它测 Grok 3</a></td>
+</tr>
+<tr class="even">
+<td>让鹈鹕骑起来</td>
+<td><code id="pelican-prompt-4">Generate an animated SVG of a pelican riding a bicycle</code><button type="button" class="copy" data-copy="pelican-prompt-4" hidden="hidden">复制原文</button></td>
+<td><a href="https://x.com/JeffDean/status/2024525132266688757">Jeff Dean 发的动画对比</a> · <a href="https://static.simonwillison.net/static/2026/5-minutes-llms/5-minutes-llms.017.jpeg">画面里的提示词</a></td>
+</tr>
+<tr class="odd">
+<td>把动画做成单个网页</td>
+<td><code id="pelican-prompt-5">Create a self-contained HTML file with a 2D SVG animation of a pelican riding a bicycle</code><button type="button" class="copy" data-copy="pelican-prompt-5" hidden="hidden">复制原文</button></td>
+<td><a href="https://pelicanbenchmark.com/?track=animated_html">Pelican Benchmark 社区的动画题和作品</a></td>
+</tr>
+<tr class="even">
+<td>用 MuJoCo 做物理仿真（进阶）</td>
+<td><code id="pelican-prompt-6">/goal Generate a pelican riding a bicycle simulation in MuJoCo</code><button type="button" class="copy" data-copy="pelican-prompt-6" hidden="hidden">复制原文</button></td>
+<td><a href="https://x.com/jyluxx/status/2123289016116408651">Caden Lu 的演示</a>，用的是 <a href="https://github.com/google-deepmind/robotics-antigravity-plugin">Antigravity 的 Robotics 插件</a></td>
+</tr>
+</tbody>
+</table>
+</div><p>静态图和两种动画生成的是 SVG 或 HTML 文件，用浏览器就能打开。最后一行用的是物理仿真软件 MuJoCo。它会计算车轮接触地面时，车子怎样前进、还能不能保持平衡。想看效果，点表里的演示就行。想自己试，可以像 Caden 那样用 Antigravity 的 Robotics 插件生成并运行仿真。</p>
+<p>你也可以自己写一句提示词，原样发给不同模型，把它们第一次画出来的鹈鹕并排看。OpenRouter 就收录了许多模型按经典原题画的静态图。<a href="https://openrouter.ai/benchmarks/media/sketch/pelican-on-a-bike">看 OpenRouter 的作品对照</a></p>
+<figure><img src="./cover.png" alt="骑行动作示意封面" decoding="async"><figcaption>骑行动作示意（无声）。这只鹈鹕的脚跟着踏板转，翅膀却收在身侧，原来它一路都在撒把骑车。<a href="./ride.svg">看 SVG 动画</a></figcaption>
+</figure>
+<h2 id="把同一句话留给下一个模型">把同一句话留给下一个模型</h2>
+<p>最让我感慨的，是 Simon 给模型的题目一直没变。2024 年，6 月版的 Claude 3.5 Sonnet 用一个灰椭圆当鸟身，两条腿从底下直直地垂下来。到了 2026 年，Gemini 3.1 Pro 画的鹈鹕戴着棒球帽，两条腿分在车架两侧，车篮里还探出一条鱼。把两张图摆在一起，模型这两年的进步一下就有了实感。看第一张时，我还在找哪几笔是鸟。看第二张时，我已经开始猜那条鱼是乘客还是午饭了。<a href="https://simonwillison.net/2024/Oct/25/pelicans-on-a-bicycle/">看 2024 年的图</a> · <a href="https://simonwillison.net/2026/Feb/19/gemini-31-pro/">看 2026 年的图</a></p>
+<p>我也越来越爱看网友给这只鹈鹕出什么新题。我看到 Addy Osmani 给它做了个 3D 骑行游戏，让它骑着车在城里兜风。Caden Lu 则在物理仿真里把路面调得像冰一样滑，想试试这辆车还能撑多久。他记录的结果是不到两秒。最早只是请模型画一只鸟，谁能想到，后来竟有人认真测起了它的车技？<a href="https://x.com/addyosmani/status/2102436416437580159">看城市骑行游戏</a> · <a href="https://x.com/jyluxx/status/2123289016116408651">看冰面测试结果</a></p>
+<p>轮到我，我想给这只鹈鹕出道有点剧情的题。它系着红围巾，在海边慢悠悠地骑着车。一只青蛙忽然骑着小自行车从后面超过它。我好奇的是，模型会怎么画出鹈鹕回过神来、决定追上去的那一瞬间？</p>
+<blockquote>
+<p id="pelican-prompt-2">Create a seamlessly looping, self-contained animated SVG. A pelican pedals leisurely along a seaside path, its red scarf fluttering in the breeze. A frog on a tiny bicycle races past it from behind. The pelican spots the frog and gives chase.</p>
+</blockquote>
+<figure><img src="./gpt-astra-6-2.svg" alt="GPT Astra 6.2 的红围巾鹈鹕与青蛙追逐动画" decoding="async"><figcaption><strong>GPT Astra 6.2（xhigh max）</strong> · <em>The Breakaway</em> · 14 秒循环。<a href="./gpt-astra-6-2.svg" download="gpt-astra-6-2.svg">下载原始 SVG</a></figcaption>
+</figure>
+<figure><img src="./gemini-4-carbon.svg" alt="Gemini 4 Carbon 的海边骑车追逐动画" decoding="async"><figcaption><strong>Gemini 4 Carbon（high）</strong> · Google Antigravity · <em>Pelican &amp; Frog Seaside Bicycle Chase</em> · 16 秒循环。<a href="./gemini-4-carbon.svg" download="gemini-4-carbon.svg">下载原始 SVG</a></figcaption>
+</figure>
+<p>以后遇到我能用上的新模型，我就把这段英文原样发过去，留下第一次生成的动画。等过两年把它们摆在一起，我想看看，那时还有什么细节，会像今天车篮里探出头的那条鱼一样让我意外。</p>
+</article><div class="article-bottom"><img src="/assets/lily-avatar-small.webp" alt="Lily 头像" width="51" height="51"><div><strong>作者 Lily</strong>对新工具保持好奇，亲自尝试，分享学到的东西。</div></div>
+</div></main>
+<footer class="site-footer" data-ui-region lang="en"><div class="container footer-grid"><a href="/" data-home-link="" class="wordmark">Lily<span class="dot">.</span></a><span data-ui-en="Made with curiosity · © 2026 Lily" data-ui-zh="保持好奇 · © 2026 Lily">Made with curiosity · © 2026 Lily</span><a href="/#articles" data-home-link="#articles" data-ui-en="Back to articles ↑" data-ui-zh="返回文章列表 ↑">Back to articles ↑</a></div></footer>
+<script>
+  for (const button of document.querySelectorAll('[data-copy]')) {
+    const promptText = document.getElementById(button.dataset.copy);
+    button.hidden = false;
+    button.setAttribute('aria-live', 'polite');
+    button.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(promptText.textContent);
+        button.textContent = '已复制';
+      } catch {
+        const range = document.createRange();
+        range.selectNodeContents(promptText);
+        const selection = window.getSelection();
+        selection.removeAllRanges();
+        selection.addRange(range);
+        button.textContent = '已选中，可手动复制';
+      }
+    });
+  }
+</script>
+</body>
+</html>

@@ -37,6 +37,9 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://suereey.github.io/guides/amazon-ai-shopping-agents/"/>
   </url>
   <url>
+    <loc>https://suereey.com/guides/pelican-riding-a-bicycle/</loc>
+  </url>
+  <url>
     <loc>https://suereey.github.io/lab/kafka-playground/</loc>
   </url>
 </urlset>

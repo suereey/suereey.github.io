@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 330" role="img" aria-labelledby="title desc">
+  <title id="title">Pelican on a seaside bicycle ride</title>
+  <desc id="desc">A white pelican rides a turquoise bicycle in profile. Both wheels spin clockwise, and its webbed feet follow opposite pedals around the crank.</desc>
+
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#ccece8"/>
+      <stop offset="1" stop-color="#fff3d8"/>
+    </linearGradient>
+    <g id="wheel">
+      <circle r="48" fill="none" stroke="#263e43" stroke-width="8"/>
+      <circle r="44" fill="none" stroke="#fff5d9" stroke-width="3"/>
+      <g fill="none" stroke="#718e8b" stroke-width="1.6">
+        <path d="M-43 0H43 M0-43V43 M-30.4-30.4l60.8 60.8 M-30.4 30.4l60.8-60.8"/>
+        <path d="M-43 0H43 M0-43V43 M-30.4-30.4l60.8 60.8 M-30.4 30.4l60.8-60.8" transform="rotate(22.5)"/>
+        <path d="M-30-27l7 7" stroke="#f6a530" stroke-width="5"/>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="0.9s" repeatCount="indefinite"/>
+      </g>
+      <circle r="5" fill="#344e50"/>
+    </g>
+    <g id="foot">
+      <path d="M-9-1H12" fill="none" stroke="#293f41" stroke-width="5" stroke-linecap="round"/>
+      <path d="M-6-10Q-3-9 0-7L10-6 8-4 14-3Q9-1-4-3L-8-5Z"/>
+    </g>
+  </defs>
+
+  <rect width="520" height="330" rx="18" fill="url(#sky)"/>
+  <circle cx="423" cy="69" r="29" fill="#ffcd75"/>
+  <path d="M0 207Q63 179 124 198T251 193Q315 170 393 193T520 186V265H0Z" fill="#99c9bc"/>
+  <path d="M0 224Q82 208 156 222T307 217T453 215L520 210V279H0Z" fill="#badbd0"/>
+  <path d="M0 275Q119 269 232 276T520 273V330H0Z" fill="#e8c99b"/>
+  <path d="M0 286H520" stroke="#b49373" stroke-width="2"/>
+  <path d="M-64 300H584" fill="none" stroke="#c2a17c" stroke-width="3" stroke-linecap="round" stroke-dasharray="14 50">
+    <animate attributeName="stroke-dashoffset" from="0" to="64" dur="0.9s" repeatCount="indefinite"/>
+  </path>
+
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <use href="#wheel" x="163" y="233"/>
+    <use href="#wheel" x="346" y="233"/>
+
+    <!-- The ankle and its pedal use the same offsets at every keyframe. -->
+    <g fill="none">
+      <path stroke="#af7143" stroke-width="6.5" d="M216 151Q246 177 224 223">
+        <animate attributeName="d" dur="1.8s" repeatCount="indefinite"
+          values="M216 151Q246 177 224 223;M216 151Q251 169 230 209;M216 151Q262 164 244 203;M216 151Q273 168 258 209;M216 151Q277 179 264 223;M216 151Q269 192 258 237;M216 151Q254 201 244 243;M216 151Q245 192 230 237;M216 151Q246 177 224 223"/>
+      </path>
+      <path stroke="#738581" stroke-width="4" d="M250 231L230 231">
+        <animate attributeName="d" dur="1.8s" repeatCount="indefinite"
+          values="M250 231L230 231;M250 231L236 217;M250 231L250 211;M250 231L264 217;M250 231L270 231;M250 231L264 245;M250 231L250 251;M250 231L236 245;M250 231L230 231"/>
+      </path>
+    </g>
+    <g fill="#c68649">
+      <animateTransform attributeName="transform" type="translate" dur="1.8s" repeatCount="indefinite"
+        values="230 231;236 217;250 211;264 217;270 231;264 245;250 251;236 245;230 231"/>
+      <use href="#foot"/>
+    </g>
+
+    <path d="M163 233L216 176 250 231ZM216 176L314 166 250 231 M346 233L314 166 307 150" fill="none" stroke="#157c78" stroke-width="7"/>
+    <path d="M216 176L210 161 M307 150L314 141H330" fill="none" stroke="#42575a" stroke-width="5"/>
+    <path d="M197 160Q208 158 222 161 M324 141H334" fill="none" stroke="#553e36" stroke-width="7"/>
+    <circle cx="250" cy="231" r="12" fill="#d7e3d7" stroke="#42575a" stroke-width="3"/>
+
+    <path fill="none" stroke="#47595a" stroke-width="4" d="M250 231L270 231">
+      <animate attributeName="d" dur="1.8s" repeatCount="indefinite"
+        values="M250 231L270 231;M250 231L264 245;M250 231L250 251;M250 231L236 245;M250 231L230 231;M250 231L236 217;M250 231L250 211;M250 231L264 217;M250 231L270 231"/>
+    </path>
+    <path fill="none" stroke="#de8e48" stroke-width="7" d="M221 151Q281 179 264 223">
+      <animate attributeName="d" dur="1.8s" repeatCount="indefinite"
+        values="M221 151Q281 179 264 223;M221 151Q273 192 258 237;M221 151Q258 201 244 243;M221 151Q249 192 230 237;M221 151Q250 177 224 223;M221 151Q255 169 230 209;M221 151Q266 164 244 203;M221 151Q277 168 258 209;M221 151Q281 179 264 223"/>
+    </path>
+    <g fill="#eda044">
+      <animateTransform attributeName="transform" type="translate" dur="1.8s" repeatCount="indefinite"
+        values="270 231;264 245;250 251;236 245;230 231;236 217;250 211;264 217;270 231"/>
+      <use href="#foot"/>
+    </g>
+    <circle cx="250" cy="231" r="3" fill="#273e41"/>
+
+    <!-- A folded wing, curved neck, and long pouch give the bird its silhouette. -->
+    <g stroke="#344c50" stroke-width="2.5">
+      <path d="M135 108Q151 114 173 113Q197 99 224 107Q243 115 250 102Q255 91 252 76Q248 53 261 43Q274 32 288 40Q299 46 298 57L291 68Q273 74 275 91Q279 115 262 140Q246 162 216 160Q177 161 154 135Z" fill="#fffaf0"/>
+      <path d="M286 58Q318 63 377 66Q362 78 341 88Q318 99 300 87Q289 80 283 66Z" fill="#f1ad68"/>
+      <path d="M289 55Q329 58 378 65L380 69Q337 71 286 64Z" fill="#f6c260"/>
+      <path d="M147 115Q177 114 199 120Q220 127 239 117Q230 140 208 146Q178 154 147 115Z" fill="#dce6df"/>
+      <path d="M160 121Q182 141 205 139 M172 120Q193 134 213 133" fill="none" stroke="#96ada9" stroke-width="2"/>
+      <path d="M260 47Q252 45 251 41 M262 43Q258 37 260 34" fill="none"/>
+      <circle cx="283" cy="51" r="3" fill="#263a40" stroke="none"/>
+    </g>
+  </g>
+</svg>
