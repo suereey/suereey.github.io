@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en" data-site-page="article" data-content-language="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F5F8FC">
+  <meta name="description" content="I traced the cycling pelican back to Simon Willison’s original prompt, then asked two models to animate a seaside chase between a pelican and a frog.">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Why do people test AI by asking it to draw a pelican riding a bicycle?">
+  <meta property="og:description" content="I traced the cycling pelican back to Simon Willison’s original prompt, then asked two models to animate a seaside chase between a pelican and a frog.">
+  <meta property="og:image" content="https://suereey.com/guides/pelican-riding-a-bicycle/cover.png">
+  <meta property="og:image:alt" content="A white pelican rides a teal bicycle, its orange webbed feet on the pedals.">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="https://suereey.com/guides/pelican-riding-a-bicycle/en/">
+  <link rel="canonical" href="https://suereey.com/guides/pelican-riding-a-bicycle/en/">
+  <link rel="alternate" hreflang="en" href="https://suereey.com/guides/pelican-riding-a-bicycle/en/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://suereey.com/guides/pelican-riding-a-bicycle/">
+  <link rel="alternate" hreflang="x-default" href="https://suereey.com/guides/pelican-riding-a-bicycle/">
+  <title>Why do people test AI by asking it to draw a pelican riding a bicycle? — Lily</title>
+  <script src="/assets/site.js"></script>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="stylesheet" href="../article.css">
+</head>
+<body>
+<header class="site-header" data-ui-region lang="en">
+  <div class="container header-inner">
+    <a href="/" data-home-link="" class="wordmark" aria-label="Lily">Lily<span class="dot">.</span></a>
+    <nav class="nav" aria-label="Main navigation" data-main-nav>
+      <a href="/#articles" data-home-link="#articles" data-ui-en="Articles" data-ui-zh="文章">Articles</a>
+      <a href="/#topics" data-home-link="#topics" data-ui-en="Explore" data-ui-zh="探索">Explore</a>
+      <a href="/#about" data-home-link="#about" data-ui-en="About Lily ↗" data-ui-zh="关于 Lily ↗" class="nav-feature">About Lily ↗</a>
+    </nav>
+    <nav class="language-switch" aria-label="Website language / 网站语言" data-language-switch>
+      <a href="/" lang="en" hreflang="en" data-ui-choice="en" aria-label="English website" aria-current="true">EN</a>
+      <a href="/zh/" lang="zh-CN" hreflang="zh-Hans" data-ui-choice="zh" aria-label="中文网站">中文</a>
+    </nav>
+  </div>
+</header>
+<main class="article"><div class="container article-layout">
+  <a href="/#articles" class="back" data-ui-region lang="en" data-home-link="#articles" data-ui-en="← Back to articles" data-ui-zh="← 返回文章列表">← Back to articles</a>
+  <aside class="translation-panel" aria-label="Translation information"><div class="translation-top"><div class="translation-status"><span class="translation-icon" aria-hidden="true">↔</span><strong>AI-assisted translation · English</strong></div><a class="translation-link" href="/guides/pelican-riding-a-bicycle/" hreflang="zh-Hans" lang="en">View original (Chinese) <span aria-hidden="true">↗</span></a></div><p>Originally written in Chinese and translated into English with AI assistance. Some wording may differ from the original; please refer to the original article if anything is unclear.</p></aside>
+  <header class="article-head">
+    <span class="tag">Exploration · Drawing with AI</span>
+    <h1>Why do people test AI by asking it to draw a pelican riding a bicycle?</h1>
+    <div class="meta"><span>By Lily</span><time datetime="2026-12-01">December 1, 2026</time><span class="translation-status">English translation</span></div>
+  </header>
+
+  <article class="article-body pelican" aria-label="Article text">
+    <p>Whenever a new model comes out, someone on X digs up the same old challenge and asks the AI to draw a pelican riding a bicycle. These days the bird might be cruising along the coast on a red bike or starring in its own game, weaving through the streets of a 3D city. Put a few models’ drawings side by side and you can tell which bird looks most at home on a bike. You can pick your favorite style, too, even if you’ve never read a line of code.</p>
+
+    <h2 id="origins">Where did the prompt come from?</h2>
+    <p>It started with a little experiment Simon Willison ran in 2024. He likes pelicans, and he figured there probably wasn’t an SVG of a pelican riding a bicycle anywhere on the web yet. That made it unlikely the models had seen a ready-made drawing during training. On October 25, he published drawings from 16 models. Every one of them got the same prompt.</p>
+    <blockquote><p id="pelican-prompt-1">Generate an SVG of a pelican riding a bicycle</p></blockquote>
+    <p>All Simon asked for was a still image in SVG. Where the pelican rode and how it looked were up to the model. He gave the June and October versions of Claude 3.5 Sonnet the same prompt and posted their drawings side by side. You can still see that early pelican that looks like a handful of ovals stuck together. <a href="https://simonwillison.net/2024/Oct/25/pelicans-on-a-bicycle/">Simon’s original post and first batch of drawings</a> · <a href="https://github.com/simonw/pelican-bicycle">Original SVG files</a></p>
+    <p>Why ask for SVG (Scalable Vector Graphics) specifically? It’s a picture you can write as text. A model can use a <code>&lt;circle&gt;</code> for a wheel and a <code>&lt;path&gt;</code> to trace the pelican’s long beak. Open that code in a browser and you can see the bird and the bike it drew. <a href="https://developer.mozilla.org/zh-CN/docs/Web/SVG">MDN’s introduction to SVG (in Chinese)</a></p>
+    <p>In December 2024, after Gemini drew the picture, Simon followed up with <code>now animate it</code>, and the pelican started pedaling. In June 2025, he gave a keynote at the AI Engineer World’s Fair in San Francisco. He used pelicans drawn by different models to tell the story of the previous six months in large language models. On February 19, 2026, when Gemini 3.1 Pro came out, Google’s Jeff Dean put cycling animations from the new model and its predecessor into a single comparison video. The familiar prompt had gained just one word, <code>animated</code>. <a href="https://simonwillison.net/2024/Dec/6/gemini-exp-1206/">Simon’s two prompts and the animation</a> · <a href="https://simonwillison.net/2025/Jun/6/six-months-in-llms/">Simon’s illustrated talk transcript</a> · <a href="https://x.com/JeffDean/status/2024525132266688757">Jeff Dean’s comparison video</a></p>
+    <p>You can turn the challenge into a game, too. Addy Osmani made a pelican that cycles around a city. As he later recalled in a reply, he’d started by asking for a 3D cycling game with music and sound effects. The camera in the demo took some tweaking afterward. <a href="https://x.com/addyosmani/status/2102436416437580159">Watch the city ride</a> · <a href="https://x.com/addyosmani/status/2102470115283583233">Read Addy’s recollection of his opening prompt</a></p>
+
+    <h2 id="prompts">How do you get an AI to draw a cycling pelican?</h2>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Pelican prompts and sources, scroll horizontally">
+      <table>
+        <thead><tr><th>What to try</th><th>Prompt to copy</th><th>Source</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>Recreate the classic still image</td>
+            <td><code id="pelican-prompt-3">Generate an SVG of a pelican riding a bicycle</code><button type="button" class="copy" data-copy="pelican-prompt-3" hidden>Copy prompt</button></td>
+            <td><a href="https://simonwillison.net/2024/Oct/25/pelicans-on-a-bicycle/">Simon Willison’s original challenge</a> · <a href="https://x.com/karpathy/status/1891720635363254772">Karpathy tries it on Grok 3</a></td>
+          </tr>
+          <tr>
+            <td>Set the pelican in motion</td>
+            <td><code id="pelican-prompt-4">Generate an animated SVG of a pelican riding a bicycle</code><button type="button" class="copy" data-copy="pelican-prompt-4" hidden>Copy prompt</button></td>
+            <td><a href="https://x.com/JeffDean/status/2024525132266688757">Jeff Dean’s animation comparison</a> · <a href="https://static.simonwillison.net/static/2026/5-minutes-llms/5-minutes-llms.017.jpeg">The prompt shown on screen</a></td>
+          </tr>
+          <tr>
+            <td>Make the animation a standalone web page</td>
+            <td><code id="pelican-prompt-5">Create a self-contained HTML file with a 2D SVG animation of a pelican riding a bicycle</code><button type="button" class="copy" data-copy="pelican-prompt-5" hidden>Copy prompt</button></td>
+            <td><a href="https://pelicanbenchmark.com/?track=animated_html">The Pelican Benchmark community’s animation challenge and entries</a></td>
+          </tr>
+          <tr>
+            <td>Try a physics simulation in MuJoCo (advanced)</td>
+            <td><code id="pelican-prompt-6">/goal Generate a pelican riding a bicycle simulation in MuJoCo</code><button type="button" class="copy" data-copy="pelican-prompt-6" hidden>Copy prompt</button></td>
+            <td><a href="https://x.com/jyluxx/status/2123289016116408651">Caden Lu’s demo</a>, made with the <a href="https://github.com/google-deepmind/robotics-antigravity-plugin">Robotics plugin for Antigravity</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>The still image and the two animation prompts give you SVG or HTML files you can open in a browser. The last row uses MuJoCo, a physics simulator. It calculates how the bike moves when the wheels meet the ground and whether it stays upright. To see the result, open the demo in the table. To try it yourself, you can use the Robotics plugin for Antigravity to generate and run the simulation, as Caden did.</p>
+    <p>You can also write a prompt of your own, send it unchanged to different models, and line up their first attempts. OpenRouter has a collection of still images made by models given the classic prompt. <a href="https://openrouter.ai/benchmarks/media/sketch/pelican-on-a-bike">Compare the drawings on OpenRouter</a></p>
+    <figure>
+      <img src="../cover.png" alt="A white pelican riding a teal bicycle with its wings tucked in" decoding="async">
+      <figcaption>A closer look at the pedaling motion (silent). Its feet follow the pedals, but its wings stay tucked against its sides. Turns out it’s been riding hands-free the whole time. <a href="../ride.svg">Watch the SVG animation</a></figcaption>
+    </figure>
+
+    <h2 id="next-model">Saving the same prompt for the next model</h2>
+    <p>What stays with me is that Simon kept asking the same thing. In 2024, the June version of Claude 3.5 Sonnet drew a gray oval for the bird’s body, with two legs hanging straight down. By 2026, the pelican Gemini 3.1 Pro drew was wearing a baseball cap, with a leg on either side of the bike frame and a fish peeking out of the basket. Putting the pictures side by side made those two years of progress feel real. In the first drawing I was still trying to work out which strokes were the bird. By the second I was wondering whether the fish was a passenger or lunch. <a href="https://simonwillison.net/2024/Oct/25/pelicans-on-a-bicycle/">See the 2024 drawing</a> · <a href="https://simonwillison.net/2026/Feb/19/gemini-31-pro/">See the 2026 drawing</a></p>
+    <p>I’ve also grown fond of seeing what people ask this pelican to do next. I watched Addy Osmani send it cycling through a city in a 3D game. In his physics simulation, Caden Lu made the road as slippery as ice to see how long the bike would stay up. He clocked it at under two seconds. Who would have guessed that asking a model to draw a bird would lead to someone actually testing its cycling skills? <a href="https://x.com/addyosmani/status/2102436416437580159">Watch the city cycling game</a> · <a href="https://x.com/jyluxx/status/2123289016116408651">See how the bike fared on ice</a></p>
+    <p>For my turn, I wanted to give the pelican a little story. It’s wearing a red scarf and taking its time on a seaside ride when a frog on a tiny bike suddenly overtakes it from behind. I wanted to see how each model would draw the moment the pelican catches on and decides to give chase.</p>
+    <blockquote><p id="pelican-prompt-2">Create a seamlessly looping, self-contained animated SVG. A pelican pedals leisurely along a seaside path, its red scarf fluttering in the breeze. A frog on a tiny bicycle races past it from behind. The pelican spots the frog and gives chase.</p></blockquote>
+    <figure>
+      <img src="../gpt-astra-6-2.svg" alt="GPT Astra 6.2’s animation of a pelican in a red scarf chasing a frog" decoding="async">
+      <figcaption><strong>GPT Astra 6.2 (xhigh max)</strong> · <em>The Breakaway</em> · 14-second loop. <a href="../gpt-astra-6-2.svg" download="gpt-astra-6-2.svg">Download the original SVG</a></figcaption>
+    </figure>
+    <figure>
+      <img src="../gemini-4-carbon.svg" alt="Gemini 4 Carbon’s animation of the seaside bicycle chase" decoding="async">
+      <figcaption><strong>Gemini 4 Carbon (high)</strong> · Google Antigravity · <em>Pelican &amp; Frog Seaside Bicycle Chase</em> · 16-second loop. <a href="../gemini-4-carbon.svg" download="gemini-4-carbon.svg">Download the original SVG</a></figcaption>
+    </figure>
+    <p>Whenever I get to try a new model, I’ll send it that same English prompt and save the first animation it makes. In a couple of years I want to line them all up. I wonder what detail will catch me by surprise then, the way that fish poking its head out of the basket did today.</p>
+  </article>
+  <div class="article-bottom"><img src="/assets/lily-avatar-small.webp" alt="Lily’s avatar" width="51" height="51"><div><strong>Written by Lily</strong>Curious about new tools, trying things out, and sharing what I learn.</div></div>
+</div></main>
+<footer class="site-footer" data-ui-region lang="en"><div class="container footer-grid"><a href="/" data-home-link="" class="wordmark">Lily<span class="dot">.</span></a><span data-ui-en="Made with curiosity · © 2026 Lily" data-ui-zh="保持好奇 · © 2026 Lily">Made with curiosity · © 2026 Lily</span><a href="/#articles" data-home-link="#articles" data-ui-en="Back to articles ↑" data-ui-zh="返回文章列表 ↑">Back to articles ↑</a></div></footer>
+<script src="../copy-prompt.js"></script>
+</body>
+</html>

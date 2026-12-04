@@ -38,6 +38,15 @@
   </url>
   <url>
     <loc>https://suereey.com/guides/pelican-riding-a-bicycle/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://suereey.com/guides/pelican-riding-a-bicycle/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://suereey.com/guides/pelican-riding-a-bicycle/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://suereey.com/guides/pelican-riding-a-bicycle/"/>
+  </url>
+  <url>
+    <loc>https://suereey.com/guides/pelican-riding-a-bicycle/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://suereey.com/guides/pelican-riding-a-bicycle/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://suereey.com/guides/pelican-riding-a-bicycle/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://suereey.com/guides/pelican-riding-a-bicycle/"/>
   </url>
   <url>
     <loc>https://suereey.github.io/lab/kafka-playground/</loc>

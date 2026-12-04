@@ -1,3 +1,6 @@
+.back + .translation-panel {
+  margin-top: 12px;
+}
 .article-head h1 {
   text-wrap: balance;
 }

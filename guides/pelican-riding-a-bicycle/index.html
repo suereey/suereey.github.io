@@ -13,6 +13,9 @@
   <meta property="og:locale" content="zh_CN">
   <meta property="og:url" content="https://suereey.com/guides/pelican-riding-a-bicycle/">
   <link rel="canonical" href="https://suereey.com/guides/pelican-riding-a-bicycle/">
+  <link rel="alternate" hreflang="en" href="https://suereey.com/guides/pelican-riding-a-bicycle/en/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://suereey.com/guides/pelican-riding-a-bicycle/">
+  <link rel="alternate" hreflang="x-default" href="https://suereey.com/guides/pelican-riding-a-bicycle/">
   <title>为什么经常看到有人用「鹈鹕骑自行车」测 AI？ — Lily</title>
   <script src="/assets/site.js"></script>
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
@@ -36,6 +39,7 @@
 </header>
 <main class="article"><div class="container article-layout">
   <a href="/#articles" class="back" data-ui-region lang="en" data-home-link="#articles" data-ui-en="← Back to articles" data-ui-zh="← 返回文章列表">← Back to articles</a>
+  <aside class="translation-panel" aria-label="文章语言"><div class="translation-top"><div class="translation-status"><span class="translation-icon" aria-hidden="true">↔</span><strong>原文 · 简体中文</strong></div><a class="translation-link" href="/guides/pelican-riding-a-bicycle/en/" hreflang="en" lang="en">Read in English <span aria-hidden="true">↗</span></a></div><p>本文为中文原文，英文版由 AI 辅助翻译。</p></aside>
   <header class="article-head">
     <span class="tag">科技探索 · AI 绘图</span>
     <h1>为什么经常看到有人用「鹈鹕骑自行车」测 AI？</h1>
@@ -103,25 +107,6 @@
 </article><div class="article-bottom"><img src="/assets/lily-avatar-small.webp" alt="Lily 头像" width="51" height="51"><div><strong>作者 Lily</strong>对新工具保持好奇，亲自尝试，分享学到的东西。</div></div>
 </div></main>
 <footer class="site-footer" data-ui-region lang="en"><div class="container footer-grid"><a href="/" data-home-link="" class="wordmark">Lily<span class="dot">.</span></a><span data-ui-en="Made with curiosity · © 2026 Lily" data-ui-zh="保持好奇 · © 2026 Lily">Made with curiosity · © 2026 Lily</span><a href="/#articles" data-home-link="#articles" data-ui-en="Back to articles ↑" data-ui-zh="返回文章列表 ↑">Back to articles ↑</a></div></footer>
-<script>
-  for (const button of document.querySelectorAll('[data-copy]')) {
-    const promptText = document.getElementById(button.dataset.copy);
-    button.hidden = false;
-    button.setAttribute('aria-live', 'polite');
-    button.addEventListener('click', async () => {
-      try {
-        await navigator.clipboard.writeText(promptText.textContent);
-        button.textContent = '已复制';
-      } catch {
-        const range = document.createRange();
-        range.selectNodeContents(promptText);
-        const selection = window.getSelection();
-        selection.removeAllRanges();
-        selection.addRange(range);
-        button.textContent = '已选中，可手动复制';
-      }
-    });
-  }
-</script>
+<script src="copy-prompt.js"></script>
 </body>
 </html>
