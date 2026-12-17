@@ -75,6 +75,31 @@ h1,h2,h3,p { margin-top:0; }
 .lab-project p {margin:10px 0 0;color:var(--ink-soft);font-size:14px;}
 .lab-arrow {display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--surface);color:var(--accent-hover);font-size:18px;}
 .lab-preview {width:100%;height:auto;border:1px solid var(--hairline);border-radius:12px;box-shadow:0 4px 14px rgba(48,83,125,.08);}
+/* The HomeGuard replay is already hosted separately on this domain. */
+.lab-project + .lab-project {margin-top:22px;}
+.hg-project {position:relative;isolation:isolate;}
+.hg-project:focus-within {border-color:var(--accent);}
+.hg-project p {color:#526579;}
+.hg-project h3 a {display:flex;align-items:center;gap:10px;}
+.hg-project h3 a::after {content:"";position:absolute;inset:0;z-index:1;border-radius:17px;}
+.hg-preview {display:grid;grid-template-columns:55% 45%;align-items:center;overflow:hidden;background:var(--surface);}
+.hg-yard {min-width:0;margin:0;position:relative;}
+.hg-yard img {width:100%;height:auto;}
+.hg-yard figcaption {position:absolute;bottom:0;left:0;right:0;padding:12px 10px 5px;background:linear-gradient(transparent,rgba(12,27,43,.82) 42%);font-size:11px;color:#fff;}
+.hg-yard figcaption a {position:relative;z-index:2;text-decoration:underline;text-underline-offset:2px;}
+.hg-preview b {display:grid;place-items:center;width:20px;height:20px;border-radius:50%;font:700 11px/1 system-ui,sans-serif;background:var(--accent-light);color:var(--accent-hover);}
+.hg-yard b {position:absolute;transform:translate(-50%,-50%);background:var(--accent-hover);color:white;border:2px solid white;box-shadow:0 1px 5px #14274080;}
+.hg-yard b:nth-of-type(1) {left:67%;top:55%;}
+.hg-yard b:nth-of-type(2) {left:18.5%;top:64%;}
+.hg-yard b:nth-of-type(3) {left:72%;top:67%;}
+.hg-plan {padding:10px 8%;font-size:13px;font-weight:600;line-height:1.4;}
+.hg-plan strong {display:block;color:var(--accent-hover);font-size:12px;margin-bottom:6px;}
+.hg-plan span {display:grid;grid-template-columns:20px 1fr;align-items:center;gap:10px;padding:8px 0;}
+.hg-plan span + span {border-top:1px solid var(--hairline);}
+@media (max-width:560px) {
+  .hg-preview {grid-template-columns:minmax(0,1fr);}
+  .hg-plan {padding:16px 18px 10px;}
+}
 @media(max-width:850px){
   .lab-project {grid-template-columns:1fr;gap:16px;padding:22px 24px;}
 }
