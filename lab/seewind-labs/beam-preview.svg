@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="260" viewBox="0 0 620 260" role="img" aria-labelledby="title desc">
+  <title id="title">SolverWitness beam test</title>
+  <desc id="desc">The requested load position is 2 m from the left pin. The simulated AI places the 20 kN load 6 m from the pin on an 8 m span with a roller at the right.</desc>
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1">
+      <stop stop-color="#fbfdff"/>
+      <stop offset="1" stop-color="#edf5ff"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" x="22" y="25" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#d5e3f6" stroke-width="1.4"/>
+    </pattern>
+    <linearGradient id="steel" x2="0" y2="1">
+      <stop stop-color="#1a42bc"/>
+      <stop offset=".52" stop-color="#3e73eb"/>
+      <stop offset="1" stop-color="#81acff"/>
+    </linearGradient>
+    <pattern id="mesh" x="54" y="121" width="32" height="20" patternUnits="userSpaceOnUse">
+      <path d="M0 0V20L32 0V20M0 10H32" fill="none" stroke="#dbecff" stroke-width="1" stroke-opacity=".55"/>
+    </pattern>
+    <g id="base" stroke="#405a83" stroke-width="2" fill="none">
+      <path d="M-30 0H30" stroke-width="3"/>
+      <path d="M-19 1l-7 7m17-7l-7 7M1 1l-7 7m17-7L4 8M21 1l-7 7M30 1l-7 7"/>
+    </g>
+  </defs>
+  <rect width="620" height="260" fill="url(#paper)"/>
+  <rect width="620" height="260" fill="url(#grid)"/>
+  <g fill="#dae8ff" stroke="#304e82" stroke-width="2.6" stroke-linejoin="round">
+    <path d="M54 149 31 185H77Z"/>
+    <path d="M566 149 545 174H587Z"/>
+    <g fill="white">
+      <circle cx="554" cy="180" r="5"/>
+      <circle cx="578" cy="180" r="5"/>
+      <circle cx="54" cy="150" r="5.5"/>
+      <circle cx="566" cy="150" r="5.5"/>
+    </g>
+  </g>
+  <use href="#base" x="54" y="186"/>
+  <use href="#base" x="566" y="186"/>
+  <rect x="54" y="121" width="512" height="20" fill="url(#steel)" stroke="#204abf" stroke-width="2"/>
+  <rect x="54" y="121" width="512" height="20" fill="url(#mesh)"/>
+  <g fill="#214cbe" stroke="#173b95" stroke-width="1.5">
+    <rect x="50" y="116" width="520" height="6" rx="1"/>
+    <rect x="50" y="140" width="520" height="6" rx="1"/>
+  </g>
+  <path d="M52 117H568M52 141H568" stroke="#86adff" stroke-width="1.8"/>
+  <path d="M182 54V112" stroke="#2153ce" stroke-width="4" stroke-dasharray="8 6" fill="none"/>
+  <circle cx="182" cy="116" r="7" stroke="#2153ce" stroke-width="3.5" fill="white"/>
+  <path d="M438 54V96" stroke="#dc4c17" stroke-width="5"/>
+  <path d="M427 92H449L438 116Z" fill="#dc4c17"/>
+  <path d="M54 201V234M566 201V234M54 220H270M350 220H566M47 227l14-14m498 14 14-14" stroke="#586f91" stroke-width="2.25" fill="none"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="middle">
+    <text x="182" y="39" fill="#1e4abb">Target · 2 m</text>
+    <text x="438" y="39" fill="#b93e11">AI edit · 6 m</text>
+    <text x="454" y="82" text-anchor="start" font-size="24" fill="#a83711">20 kN</text>
+    <text x="310" y="229" fill="#284265">8 m</text>
+  </g>
+</svg>
