@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="zh-CN" data-site-page="article" data-content-language="zh">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F5F8FC">
+  <title>海边小镇的鹈鹕 · 六款模型 · OpenAI × Gemini — Lily</title>
+  <meta name="description" content="红围巾、复古自行车、海边小镇。把同一段英文 Prompt 交给三款 OpenAI 模型和三款 Gemini 模型，并排看它们画的 12 秒循环动画。">
+  <meta property="og:title" content="海边小镇的鹈鹕 · 六款模型">
+  <meta property="og:type" content="article">
+  <meta property="og:description" content="红围巾、复古自行车、海边小镇。把同一段英文 Prompt 交给三款 OpenAI 模型和三款 Gemini 模型，并排看它们画的 12 秒循环动画。">
+  <meta property="og:image" content="https://suereey.com/guides/pelican-riding-a-bicycle/compare/seaside.png">
+  <meta property="og:image:alt" content="六款模型绘制的鹈鹕骑行图">
+  <meta property="og:url" content="https://suereey.com/guides/pelican-riding-a-bicycle/compare/">
+  <meta property="og:locale" content="zh_CN">
+  <link rel="canonical" href="https://suereey.com/guides/pelican-riding-a-bicycle/compare/">
+  <link rel="alternate" hreflang="en" href="https://suereey.com/guides/pelican-riding-a-bicycle/compare/en/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://suereey.com/guides/pelican-riding-a-bicycle/compare/">
+  <link rel="alternate" hreflang="x-default" href="https://suereey.com/guides/pelican-riding-a-bicycle/compare/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="stylesheet" href="chase.css">
+  <script src="/assets/site.js"></script>
+</head>
+<body>
+<header class="site-header" data-ui-region lang="en">
+  <div class="container header-inner">
+    <a href="/" data-home-link="" class="wordmark" aria-label="Lily">Lily<span class="dot">.</span></a>
+    <nav class="nav" aria-label="Main navigation" data-main-nav>
+      <a href="/#articles" data-home-link="#articles" data-ui-en="Articles" data-ui-zh="文章">Articles</a>
+      <a href="/#topics" data-home-link="#topics" data-ui-en="Explore" data-ui-zh="探索">Explore</a>
+      <a href="/#about" data-home-link="#about" data-ui-en="About Lily ›" data-ui-zh="关于 Lily ›" class="nav-feature">About Lily ›</a>
+    </nav>
+    <nav class="language-switch" aria-label="Language / 语言">
+      <a href="/guides/pelican-riding-a-bicycle/compare/en/" lang="en" hreflang="en" aria-current="false">EN</a>
+      <a href="/guides/pelican-riding-a-bicycle/compare/" lang="zh-CN" hreflang="zh-Hans" aria-current="true">中文</a>
+    </nav>
+  </div>
+</header>
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0" aria-hidden="true"><symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 4.7a5.5 5.5 0 0 0-7.8 0l-1 1-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1 7.8 7.3 7.8-7.3 1-1a5.5 5.5 0 0 0 0-7.8Z" fill="inherit" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-expand" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6" fill="inherit" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" fill="inherit" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-play" viewBox="0 0 24 24"><path d="M6 4l13 8-13 8Z" fill="inherit" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-redo" viewBox="0 0 24 24"><path d="M3 4v6h6M3 10a9 9 0 1 1 .8 6" fill="inherit" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-copy" viewBox="0 0 24 24"><path d="M9 9h11v12H9zM15 6V3H4v12h2" fill="inherit" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19" fill="inherit" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12q10-16 20 0-10 16-20 0ZM15 12a3 3 0 1 1-6 0 3 3 0 1 1 6 0Z" fill="inherit" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-shuffle" viewBox="0 0 24 24"><path d="M3 6h2c6 0 8 12 14 12h2m-3-3 3 3-3 3M3 18h2c2 0 3-1 5-3m4-6c1-2 3-3 5-3h2m-3-3 3 3-3 3" fill="inherit" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol></svg>
+<main class="container">
+  <section class="showcase" aria-labelledby="prompt-heading">
+    <div class="prompt-label">
+      <h1 id="prompt-heading" lang="en">Prompt</h1>
+      <button type="button" class="copy" data-copy aria-live="polite" aria-label="复制英文 Prompt"><svg class="icon" aria-hidden="true"><use href="#i-copy"></use></svg><span>复制</span></button>
+    </div>
+    <p id="prompt" lang="en" dir="ltr">Create a self-contained, seamlessly looping 12-second animated SVG in 16:9. A plump, adorable pelican in a fluttering red scarf pedals a vintage bicycle along a quiet road. A sunlit seaside town drifts past, with colorful cottages, a white lighthouse, sparkling blue water and roadside flowers. Track the lone rider closely from the side. Show natural pedaling, gentle bobbing, occasional blinks and layered parallax in a richly illustrated storybook style.</p>
+    <div class="toolbar main-controls"><div class="controls">
+    <button type="button" class="action pause" disabled data-wait><svg class="icon" aria-hidden="true"><use href="#i-play"></use></svg>播放</button>
+    <button type="button" class="action restart" disabled data-wait><svg class="icon" aria-hidden="true"><use href="#i-redo"></use></svg>从头看</button>
+    <button type="button" class="action speed" aria-label="切换半速" disabled data-wait aria-pressed="false">½×</button>
+  </div>
+      <div class="controls modes">
+        <button class="action" id="order" type="button" hidden>恢复原序</button>
+        <button class="action primary" id="blind" type="button" data-wait disabled><svg class="icon" aria-hidden="true"><use href="#i-shuffle"></use></svg>盲选</button>
+        <button class="action primary" id="reveal" type="button" hidden><svg class="icon" aria-hidden="true"><use href="#i-eye"></use></svg>揭晓</button>
+      </div>
+    </div>
+    <p class="help" id="challenge" hidden>已打乱顺序。点爱心选出你最喜欢的动画，看看是哪款模型画的。</p>
+    <p id="loading" class="help" role="status">正在载入六段动画…</p>
+    <noscript><p>请启用 JavaScript 观看，或在下表中下载原始 SVG。</p></noscript>
+    <div class="gallery" id="gallery" role="group" aria-label="六段动画"><article class="film" data-name="GPT-6.3 Astra" data-seconds="12" data-key="gpt-6.3-astra">
+  <div class="screen"><button type="button" class="zoom-target" disabled data-wait aria-label="放大 GPT-6.3 Astra"><span class="expand"><svg class="icon" aria-hidden="true"><use href="#i-expand"></use></svg></span><span class="failure" hidden>加载失败</span></button></div>
+  <div class="track"><span class="progress"></span></div>
+  <div class="credits"><h2>GPT-6.3 Astra</h2><span class="runtime">12 秒</span><button class="choice" type="button" data-wait disabled aria-label="最喜欢 GPT-6.3 Astra"><svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg></button></div>
+</article><article class="film" data-name="GPT-6.2 Sol" data-seconds="12" data-key="gpt-6.2-sol">
+  <div class="screen"><button type="button" class="zoom-target" disabled data-wait aria-label="放大 GPT-6.2 Sol"><span class="expand"><svg class="icon" aria-hidden="true"><use href="#i-expand"></use></svg></span><span class="failure" hidden>加载失败</span></button></div>
+  <div class="track"><span class="progress"></span></div>
+  <div class="credits"><h2>GPT-6.2 Sol</h2><span class="runtime">12 秒</span><button class="choice" type="button" data-wait disabled aria-label="最喜欢 GPT-6.2 Sol"><svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg></button></div>
+</article><article class="film" data-name="GPT-6.1 Terra" data-seconds="12" data-key="gpt-6.1-terra">
+  <div class="screen"><button type="button" class="zoom-target" disabled data-wait aria-label="放大 GPT-6.1 Terra"><span class="expand"><svg class="icon" aria-hidden="true"><use href="#i-expand"></use></svg></span><span class="failure" hidden>加载失败</span></button></div>
+  <div class="track"><span class="progress"></span></div>
+  <div class="credits"><h2>GPT-6.1 Terra</h2><span class="runtime">12 秒</span><button class="choice" type="button" data-wait disabled aria-label="最喜欢 GPT-6.1 Terra"><svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg></button></div>
+</article><article class="film" data-name="Gemini Carbon" data-seconds="12" data-key="gemini-4-carbon">
+  <div class="screen"><button type="button" class="zoom-target" disabled data-wait aria-label="放大 Gemini Carbon"><span class="expand"><svg class="icon" aria-hidden="true"><use href="#i-expand"></use></svg></span><span class="failure" hidden>加载失败</span></button></div>
+  <div class="track"><span class="progress"></span></div>
+  <div class="credits"><h2>Gemini Carbon</h2><span class="runtime">12 秒</span><button class="choice" type="button" data-wait disabled aria-label="最喜欢 Gemini Carbon"><svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg></button></div>
+</article><article class="film" data-name="Gemini Neon" data-seconds="12" data-key="gemini-4-neon">
+  <div class="screen"><button type="button" class="zoom-target" disabled data-wait aria-label="放大 Gemini Neon"><span class="expand"><svg class="icon" aria-hidden="true"><use href="#i-expand"></use></svg></span><span class="failure" hidden>加载失败</span></button></div>
+  <div class="track"><span class="progress"></span></div>
+  <div class="credits"><h2>Gemini Neon</h2><span class="runtime">12 秒</span><button class="choice" type="button" data-wait disabled aria-label="最喜欢 Gemini Neon"><svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg></button></div>
+</article><article class="film" data-name="Gemini Helium" data-seconds="12" data-key="gemini-helium">
+  <div class="screen"><button type="button" class="zoom-target" disabled data-wait aria-label="放大 Gemini Helium"><span class="expand"><svg class="icon" aria-hidden="true"><use href="#i-expand"></use></svg></span><span class="failure" hidden>加载失败</span></button></div>
+  <div class="track"><span class="progress"></span></div>
+  <div class="credits"><h2>Gemini Helium</h2><span class="runtime">12 秒</span><button class="choice" type="button" data-wait disabled aria-label="最喜欢 Gemini Helium"><svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg></button></div>
+</article></div>
+    <p id="verdict" role="status"></p>
+    <p class="help">点画面放大，点爱心选出最喜欢的一幅。刷新后选择会清除。</p>
+  </section>
+  <details class="source" id="reference" open>
+    <summary>Prompt 与 SVG 的 token 数 · 原文件下载</summary>
+    <p class="method">统一使用分词器 <code>o200k_base</code> 统计上方的英文 Prompt 和各份 SVG 源文件。数值表示文本长度，不含推理过程、工具调用或系统指令，无法据此推算实际用量。</p>
+    <div class="scroll-table" role="region" aria-label="Prompt 和 SVG 的 token 数">
+    <table class="facts"><thead><tr><th scope="col">模型</th><th scope="col">输入<small>Prompt tokens</small></th><th scope="col">输出<small>SVG tokens</small></th><th scope="col">原文件</th></tr></thead>
+    <tbody><tr><th scope="row">GPT-6.3 Astra<small>Codex</small></th><td>97</td><td>114,833</td><td><a id="file-gpt-6.3-astra" aria-label="下载 GPT-6.3 Astra SVG" href="gpt-6.3-astra.svg" download="gpt-6.3-astra.svg">SVG ↓</a></td></tr><tr><th scope="row">GPT-6.2 Sol<small>Codex</small></th><td>97</td><td>179,103</td><td><a id="file-gpt-6.2-sol" aria-label="下载 GPT-6.2 Sol SVG" href="gpt-6.2-sol.svg" download="gpt-6.2-sol.svg">SVG ↓</a></td></tr><tr><th scope="row">GPT-6.1 Terra<small>Codex</small></th><td>97</td><td>11,325</td><td><a id="file-gpt-6.1-terra" aria-label="下载 GPT-6.1 Terra SVG" href="gpt-6.1-terra.svg" download="gpt-6.1-terra.svg">SVG ↓</a></td></tr><tr><th scope="row">Gemini Carbon<small>Google Antigravity</small></th><td>97</td><td>266,608</td><td><a id="file-gemini-4-carbon" aria-label="下载 Gemini Carbon SVG" href="gemini-4-carbon.svg" download="gemini-4-carbon.svg">SVG ↓</a></td></tr><tr><th scope="row">Gemini Neon<small>Google AI Studio</small></th><td>97</td><td>28,722</td><td><a id="file-gemini-4-neon" aria-label="下载 Gemini Neon SVG" href="gemini-4-neon.svg" download="gemini-4-neon.svg">SVG ↓</a></td></tr><tr><th scope="row">Gemini Helium<small>Google AI Studio</small></th><td>97</td><td>22,853</td><td><a id="file-gemini-helium" aria-label="下载 Gemini Helium SVG" href="gemini-helium.svg" download="gemini-helium.svg">SVG ↓</a></td></tr></tbody></table></div>
+    <div class="usage">
+      <h3>平台记录的实际用量</h3>
+      <p>Google AI Studio 分别记录了以下单轮对话的 token 数。其余四份作品没有可核对的分项记录。</p>
+      <div class="scroll-table"><table class="facts metered"><thead><tr><th scope="col">模型</th><th scope="col">输入</th><th scope="col">输出</th><th scope="col">思考</th><th scope="col">总计</th></tr></thead>
+      <tbody><tr><th scope="row">Gemini Neon</th><td>127</td><td>36,805</td><td>14,393</td><td>51,325</td></tr><tr><th scope="row">Gemini Helium</th><td>127</td><td>29,293</td><td>11,617</td><td>41,037</td></tr></tbody></table></div>
+    </div>
+    <details class="notes"><summary>生成方式</summary>
+    <p>第一排是 ChatGPT 系列的三款模型，分别在独立的 Codex 会话中生成。Astra 沿用选稿时的海边小镇版本。第二排是 Gemini，Carbon 在 Google Antigravity 中生成，Neon 和 Helium 分别在 Google AI Studio 的新对话中生成，均关闭了搜索。</p>
+    <p>六款模型收到相同的英文创作提示，思考等级均为 High。各工具的文件导出说明和推理预算有所不同。表中的输出长度包括程序绘制的所有图形数据。</p>
+    <p class="smallprint">中文原文 · 2026 年 12 月 18 日</p>
+    </details>
+  </details>
+  <div class="trail"><a href="/guides/pelican-riding-a-bicycle/">← 回到《鹈鹕骑自行车》</a><a href="/guides/pelican-riding-a-bicycle/compare/en/" lang="en" hreflang="en">English (AI translation) ›</a></div>
+</main>
+<dialog id="cinema" aria-labelledby="cinema-title">
+  <div class="line"><span id="cinema-title"></span><button type="button" id="close" aria-label="关闭"><svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg></button></div>
+  <div id="big" class="screen"></div>
+  <div class="seekbar"><input id="seek" type="range" min="0" max="12" step="0.01" value="0" aria-label="动画播放进度"><output id="timer" for="seek"></output></div>
+  <div class="dialog-controls"><div class="controls">
+    <button type="button" class="action pause" disabled data-wait><svg class="icon" aria-hidden="true"><use href="#i-play"></use></svg>播放</button>
+    <button type="button" class="action restart" disabled data-wait><svg class="icon" aria-hidden="true"><use href="#i-redo"></use></svg>从头看</button>
+    <button type="button" class="action speed" aria-label="切换半速" disabled data-wait aria-pressed="false">½×</button>
+  </div></div>
+</dialog>
+<footer class="site-footer" data-ui-region lang="en"><div class="container footer-grid"><a href="/" data-home-link="" class="wordmark">Lily<span class="dot">.</span></a><span data-ui-en="Made with curiosity · © 2026 Lily" data-ui-zh="保持好奇 · © 2026 Lily">Made with curiosity · © 2026 Lily</span><a href="/#articles" data-home-link="#articles" data-ui-en="Back to articles ↑" data-ui-zh="返回文章列表 ↑">Back to articles ↑</a></div></footer>
+<script src="chase.js"></script>
+</body>
+</html>

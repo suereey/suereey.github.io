@@ -163,3 +163,33 @@
 .pelican pre { white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.6; padding: 1em; background: var(--surface-tint); }
 .pelican td .copy { display: block; }
 @media(max-width: 600px) { .pelican .table-scroll table { min-width: 36rem; } }
+
+/* Link to the six films from the prompt in both article languages. */
+.pelican a.pelican-compare {
+  display: block;
+  margin: 22px 0 28px;
+  padding: clamp(16px, 3vw, 24px);
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--hairline);
+  border-radius: 12px;
+  text-decoration: none;
+  font-size: 0.94rem;
+  line-height: 1.8;
+}
+.pelican .pelican-compare strong {
+  display: block;
+  margin-bottom: 6px;
+  font: 700 1.32rem/1.4 Georgia, "Songti SC", serif;
+}
+.pelican .pelican-compare .compare-link {
+  display: block;
+  margin-top: 10px;
+  color: var(--accent-hover);
+  font-weight: 700;
+}
+.pelican .pelican-compare:hover,
+.pelican .pelican-compare:focus-visible {
+  background: var(--surface-tint);
+  border-color: var(--accent);
+}

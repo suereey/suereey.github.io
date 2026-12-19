@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en" data-site-page="article" data-content-language="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F5F8FC">
+  <title>A seaside ride · Six models · OpenAI × Gemini — Lily</title>
+  <meta name="description" content="One prompt, six 12-second SVG animations. Compare how OpenAI and Gemini draw a pelican cycling through a sunlit seaside town.">
+  <meta property="og:title" content="A seaside ride · Six models">
+  <meta property="og:type" content="article">
+  <meta property="og:description" content="One prompt, six 12-second SVG animations. Compare how OpenAI and Gemini draw a pelican cycling through a sunlit seaside town.">
+  <meta property="og:image" content="https://suereey.com/guides/pelican-riding-a-bicycle/compare/seaside.png">
+  <meta property="og:image:alt" content="Six illustrations of a pelican riding a bicycle by the sea">
+  <meta property="og:url" content="https://suereey.com/guides/pelican-riding-a-bicycle/compare/en/">
+  <meta property="og:locale" content="en_US">
+  <link rel="canonical" href="https://suereey.com/guides/pelican-riding-a-bicycle/compare/en/">
+  <link rel="alternate" hreflang="en" href="https://suereey.com/guides/pelican-riding-a-bicycle/compare/en/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://suereey.com/guides/pelican-riding-a-bicycle/compare/">
+  <link rel="alternate" hreflang="x-default" href="https://suereey.com/guides/pelican-riding-a-bicycle/compare/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="stylesheet" href="../chase.css">
+  <script src="/assets/site.js"></script>
+</head>
+<body>
+<header class="site-header" data-ui-region lang="en">
+  <div class="container header-inner">
+    <a href="/" data-home-link="" class="wordmark" aria-label="Lily">Lily<span class="dot">.</span></a>
+    <nav class="nav" aria-label="Main navigation" data-main-nav>
+      <a href="/#articles" data-home-link="#articles" data-ui-en="Articles" data-ui-zh="文章">Articles</a>
+      <a href="/#topics" data-home-link="#topics" data-ui-en="Explore" data-ui-zh="探索">Explore</a>
+      <a href="/#about" data-home-link="#about" data-ui-en="About Lily ›" data-ui-zh="关于 Lily ›" class="nav-feature">About Lily ›</a>
+    </nav>
+    <nav class="language-switch" aria-label="Language / 语言">
+      <a href="/guides/pelican-riding-a-bicycle/compare/en/" lang="en" hreflang="en" aria-current="true">EN</a>
+      <a href="/guides/pelican-riding-a-bicycle/compare/" lang="zh-CN" hreflang="zh-Hans" aria-current="false">中文</a>
+    </nav>
+  </div>
+</header>
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0" aria-hidden="true"><symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 4.7a5.5 5.5 0 0 0-7.8 0l-1 1-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1 7.8 7.3 7.8-7.3 1-1a5.5 5.5 0 0 0 0-7.8Z" fill="inherit" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-expand" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6" fill="inherit" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" fill="inherit" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-play" viewBox="0 0 24 24"><path d="M6 4l13 8-13 8Z" fill="inherit" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-redo" viewBox="0 0 24 24"><path d="M3 4v6h6M3 10a9 9 0 1 1 .8 6" fill="inherit" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-copy" viewBox="0 0 24 24"><path d="M9 9h11v12H9zM15 6V3H4v12h2" fill="inherit" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19" fill="inherit" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12q10-16 20 0-10 16-20 0ZM15 12a3 3 0 1 1-6 0 3 3 0 1 1 6 0Z" fill="inherit" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-shuffle" viewBox="0 0 24 24"><path d="M3 6h2c6 0 8 12 14 12h2m-3-3 3 3-3 3M3 18h2c2 0 3-1 5-3m4-6c1-2 3-3 5-3h2m-3-3 3 3-3 3" fill="inherit" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol></svg>
+<main class="container">
+  <section class="showcase" aria-labelledby="prompt-heading">
+    <div class="prompt-label">
+      <h1 id="prompt-heading" lang="en">Prompt</h1>
+      <button type="button" class="copy" data-copy aria-live="polite" aria-label="Copy prompt"><svg class="icon" aria-hidden="true"><use href="#i-copy"></use></svg><span>Copy</span></button>
+    </div>
+    <p id="prompt" lang="en" dir="ltr">Create a self-contained, seamlessly looping 12-second animated SVG in 16:9. A plump, adorable pelican in a fluttering red scarf pedals a vintage bicycle along a quiet road. A sunlit seaside town drifts past, with colorful cottages, a white lighthouse, sparkling blue water and roadside flowers. Track the lone rider closely from the side. Show natural pedaling, gentle bobbing, occasional blinks and layered parallax in a richly illustrated storybook style.</p>
+    <div class="toolbar main-controls"><div class="controls">
+    <button type="button" class="action pause" disabled data-wait><svg class="icon" aria-hidden="true"><use href="#i-play"></use></svg>Play</button>
+    <button type="button" class="action restart" disabled data-wait><svg class="icon" aria-hidden="true"><use href="#i-redo"></use></svg>Replay</button>
+    <button type="button" class="action speed" aria-label="Toggle half speed" disabled data-wait aria-pressed="false">½×</button>
+  </div>
+      <div class="controls modes">
+        <button class="action" id="order" type="button" hidden>Reset order</button>
+        <button class="action primary" id="blind" type="button" data-wait disabled><svg class="icon" aria-hidden="true"><use href="#i-shuffle"></use></svg>Blind test</button>
+        <button class="action primary" id="reveal" type="button" hidden><svg class="icon" aria-hidden="true"><use href="#i-eye"></use></svg>Reveal</button>
+      </div>
+    </div>
+    <p class="help" id="challenge" hidden>The films are shuffled. Choose a heart to reveal the models.</p>
+    <p id="loading" class="help" role="status">Loading the six films…</p>
+    <noscript><p>Enable JavaScript to compare the films or download the SVGs below.</p></noscript>
+    <div class="gallery" id="gallery" role="group" aria-label="Six animations"><article class="film" data-name="GPT-6.3 Astra" data-seconds="12" data-key="gpt-6.3-astra">
+  <div class="screen"><button type="button" class="zoom-target" disabled data-wait aria-label="Enlarge GPT-6.3 Astra"><span class="expand"><svg class="icon" aria-hidden="true"><use href="#i-expand"></use></svg></span><span class="failure" hidden>Could not load this film</span></button></div>
+  <div class="track"><span class="progress"></span></div>
+  <div class="credits"><h2>GPT-6.3 Astra</h2><span class="runtime">12 s</span><button class="choice" type="button" data-wait disabled aria-label="Pick GPT-6.3 Astra"><svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg></button></div>
+</article><article class="film" data-name="GPT-6.2 Sol" data-seconds="12" data-key="gpt-6.2-sol">
+  <div class="screen"><button type="button" class="zoom-target" disabled data-wait aria-label="Enlarge GPT-6.2 Sol"><span class="expand"><svg class="icon" aria-hidden="true"><use href="#i-expand"></use></svg></span><span class="failure" hidden>Could not load this film</span></button></div>
+  <div class="track"><span class="progress"></span></div>
+  <div class="credits"><h2>GPT-6.2 Sol</h2><span class="runtime">12 s</span><button class="choice" type="button" data-wait disabled aria-label="Pick GPT-6.2 Sol"><svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg></button></div>
+</article><article class="film" data-name="GPT-6.1 Terra" data-seconds="12" data-key="gpt-6.1-terra">
+  <div class="screen"><button type="button" class="zoom-target" disabled data-wait aria-label="Enlarge GPT-6.1 Terra"><span class="expand"><svg class="icon" aria-hidden="true"><use href="#i-expand"></use></svg></span><span class="failure" hidden>Could not load this film</span></button></div>
+  <div class="track"><span class="progress"></span></div>
+  <div class="credits"><h2>GPT-6.1 Terra</h2><span class="runtime">12 s</span><button class="choice" type="button" data-wait disabled aria-label="Pick GPT-6.1 Terra"><svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg></button></div>
+</article><article class="film" data-name="Gemini Carbon" data-seconds="12" data-key="gemini-4-carbon">
+  <div class="screen"><button type="button" class="zoom-target" disabled data-wait aria-label="Enlarge Gemini Carbon"><span class="expand"><svg class="icon" aria-hidden="true"><use href="#i-expand"></use></svg></span><span class="failure" hidden>Could not load this film</span></button></div>
+  <div class="track"><span class="progress"></span></div>
+  <div class="credits"><h2>Gemini Carbon</h2><span class="runtime">12 s</span><button class="choice" type="button" data-wait disabled aria-label="Pick Gemini Carbon"><svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg></button></div>
+</article><article class="film" data-name="Gemini Neon" data-seconds="12" data-key="gemini-4-neon">
+  <div class="screen"><button type="button" class="zoom-target" disabled data-wait aria-label="Enlarge Gemini Neon"><span class="expand"><svg class="icon" aria-hidden="true"><use href="#i-expand"></use></svg></span><span class="failure" hidden>Could not load this film</span></button></div>
+  <div class="track"><span class="progress"></span></div>
+  <div class="credits"><h2>Gemini Neon</h2><span class="runtime">12 s</span><button class="choice" type="button" data-wait disabled aria-label="Pick Gemini Neon"><svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg></button></div>
+</article><article class="film" data-name="Gemini Helium" data-seconds="12" data-key="gemini-helium">
+  <div class="screen"><button type="button" class="zoom-target" disabled data-wait aria-label="Enlarge Gemini Helium"><span class="expand"><svg class="icon" aria-hidden="true"><use href="#i-expand"></use></svg></span><span class="failure" hidden>Could not load this film</span></button></div>
+  <div class="track"><span class="progress"></span></div>
+  <div class="credits"><h2>Gemini Helium</h2><span class="runtime">12 s</span><button class="choice" type="button" data-wait disabled aria-label="Pick Gemini Helium"><svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg></button></div>
+</article></div>
+    <p id="verdict" role="status"></p>
+    <p class="help">Open a film to zoom in. Choose a heart to mark your favorite until you refresh the page.</p>
+  </section>
+  <details class="source" id="reference" open>
+    <summary>Prompt and SVG token counts · Downloads</summary>
+    <p class="method">We use <code>o200k_base</code> to measure the English prompt and each original SVG file. Counts describe text length only. They exclude reasoning, tool calls and system instructions. See the separate provider counts below.</p>
+    <div class="scroll-table" role="region" aria-label="Prompt and SVG token counts">
+    <table class="facts"><thead><tr><th scope="col">Model</th><th scope="col">Input<small>Prompt tokens</small></th><th scope="col">Output<small>SVG tokens</small></th><th scope="col">File</th></tr></thead>
+    <tbody><tr><th scope="row">GPT-6.3 Astra<small>Codex</small></th><td>97</td><td>114,833</td><td><a id="file-gpt-6.3-astra" aria-label="Download GPT-6.3 Astra SVG" href="../gpt-6.3-astra.svg" download="gpt-6.3-astra.svg">SVG ↓</a></td></tr><tr><th scope="row">GPT-6.2 Sol<small>Codex</small></th><td>97</td><td>179,103</td><td><a id="file-gpt-6.2-sol" aria-label="Download GPT-6.2 Sol SVG" href="../gpt-6.2-sol.svg" download="gpt-6.2-sol.svg">SVG ↓</a></td></tr><tr><th scope="row">GPT-6.1 Terra<small>Codex</small></th><td>97</td><td>11,325</td><td><a id="file-gpt-6.1-terra" aria-label="Download GPT-6.1 Terra SVG" href="../gpt-6.1-terra.svg" download="gpt-6.1-terra.svg">SVG ↓</a></td></tr><tr><th scope="row">Gemini Carbon<small>Google Antigravity</small></th><td>97</td><td>266,608</td><td><a id="file-gemini-4-carbon" aria-label="Download Gemini Carbon SVG" href="../gemini-4-carbon.svg" download="gemini-4-carbon.svg">SVG ↓</a></td></tr><tr><th scope="row">Gemini Neon<small>Google AI Studio</small></th><td>97</td><td>28,722</td><td><a id="file-gemini-4-neon" aria-label="Download Gemini Neon SVG" href="../gemini-4-neon.svg" download="gemini-4-neon.svg">SVG ↓</a></td></tr><tr><th scope="row">Gemini Helium<small>Google AI Studio</small></th><td>97</td><td>22,853</td><td><a id="file-gemini-helium" aria-label="Download Gemini Helium SVG" href="../gemini-helium.svg" download="gemini-helium.svg">SVG ↓</a></td></tr></tbody></table></div>
+    <div class="usage">
+      <h3>Provider-reported usage</h3>
+      <p>Google AI Studio reported the following token counts for each single-turn chat. A comparable breakdown was unavailable for the other four runs.</p>
+      <div class="scroll-table"><table class="facts metered"><thead><tr><th scope="col">Model</th><th scope="col">Input</th><th scope="col">Output</th><th scope="col">Thought</th><th scope="col">Total</th></tr></thead>
+      <tbody><tr><th scope="row">Gemini Neon</th><td>127</td><td>36,805</td><td>14,393</td><td>51,325</td></tr><tr><th scope="row">Gemini Helium</th><td>127</td><td>29,293</td><td>11,617</td><td>41,037</td></tr></tbody></table></div>
+    </div>
+    <details class="notes"><summary>Generation details</summary>
+    <p>The top row shows three ChatGPT models run in independent Codex sessions. Astra uses the original seaside town selection. The bottom row shows Gemini Carbon from Google Antigravity, plus Neon and Helium from separate Google AI Studio chats with search turned off.</p>
+    <p>Each model received the same English creative prompt at High. File export instructions and reasoning budgets varied by tool. The output column includes all vector data in the finished file, including shapes drawn programmatically.</p>
+    <p class="smallprint">AI-assisted English translation · December 18, 2026</p>
+    </details>
+  </details>
+  <div class="trail"><a href="/guides/pelican-riding-a-bicycle/en/">← Back to the pelican story</a><a href="/guides/pelican-riding-a-bicycle/compare/" lang="zh-CN" hreflang="zh-Hans">阅读中文原文 ›</a></div>
+</main>
+<dialog id="cinema" aria-labelledby="cinema-title">
+  <div class="line"><span id="cinema-title"></span><button type="button" id="close" aria-label="Close"><svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg></button></div>
+  <div id="big" class="screen"></div>
+  <div class="seekbar"><input id="seek" type="range" min="0" max="12" step="0.01" value="0" aria-label="Playback position"><output id="timer" for="seek"></output></div>
+  <div class="dialog-controls"><div class="controls">
+    <button type="button" class="action pause" disabled data-wait><svg class="icon" aria-hidden="true"><use href="#i-play"></use></svg>Play</button>
+    <button type="button" class="action restart" disabled data-wait><svg class="icon" aria-hidden="true"><use href="#i-redo"></use></svg>Replay</button>
+    <button type="button" class="action speed" aria-label="Toggle half speed" disabled data-wait aria-pressed="false">½×</button>
+  </div></div>
+</dialog>
+<footer class="site-footer" data-ui-region lang="en"><div class="container footer-grid"><a href="/" data-home-link="" class="wordmark">Lily<span class="dot">.</span></a><span data-ui-en="Made with curiosity · © 2026 Lily" data-ui-zh="保持好奇 · © 2026 Lily">Made with curiosity · © 2026 Lily</span><a href="/#articles" data-home-link="#articles" data-ui-en="Back to articles ↑" data-ui-zh="返回文章列表 ↑">Back to articles ↑</a></div></footer>
+<script src="../chase.js"></script>
+</body>
+</html>
